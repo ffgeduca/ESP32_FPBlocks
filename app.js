@@ -6,7 +6,7 @@
   'use strict';
 
   const FPBlocks = (global.FPBlocks = global.FPBlocks || {});
-  FPBlocks.APP_VERSION = 'v0.1.0-alpha.5';
+  FPBlocks.APP_VERSION = 'v0.2.0-alpha.1';
   FPBlocks.STATE_SCHEMA_VERSION = 1;
 
   const STORAGE_KEY = 'esp32_fpblocks_app_v1';

@@ -24,6 +24,7 @@ ESP32_FPBlocks/
 ├── LICENSE-CODE                    # Texto íntegro PolyForm Noncommercial License 1.0.0 (código y scripts)
 ├── LICENSE-DOCS                    # Texto íntegro CC BY-NC-SA 4.0 (documentación, guías, diseño, iconos)
 ├── README.md                       # Documentación de aula, uso offline, PWA y despliegue
+├── CHANGELOG.md                    # Historial consolidado de versiones preliminares
 ├── ARCHITECTURE.md                 # Este documento técnico
 ├── .gitignore                      # Exclusión de binarios pesados, borradores y temporales
 ├── css/
@@ -86,11 +87,11 @@ python3 scripts/build_dist.py
 
 ---
 
-## 3. Versionado y publicación de versiones preliminares (`v0.1.0-alpha.x`)
+## 3. Versionado y publicación de versiones preliminares (`v0.2.0-alpha.x`)
 
 Se sigue el flujo semántico de versiones preliminares en la rama `main`:
 
-1. **Actualizar versión visible** si procede (en `app.js`, `index.html`, `sw.js`, `README.md` y etiqueta del release).
+1. **Actualizar versión visible** si procede (en `app.js`, `index.html`, `sw.js`, `README.md`, `CHANGELOG.md` y etiqueta del *release*).
 2. **Regenerar y verificar el paquete offline:**
    ```bash
    python3 scripts/build_dist.py
@@ -105,11 +106,11 @@ Se sigue el flujo semántico de versiones preliminares en la rama `main`:
 4. **Publicar o actualizar el pre-release adjuntando el HTML:**
    ```bash
    # Nuevo pre-release
-   gh release create v0.1.0-alpha.2 dist/FPBlocks_1CFGM_IEA.html \
-     --title "v0.1.0-alpha.2 - Versión preliminar" \
+   gh release create v0.2.0-alpha.1 dist/FPBlocks_1CFGM_IEA.html \
+     --title "v0.2.0-alpha.1 - Versión preliminar" \
      --notes "Cambios de la versión preliminar (PolyForm Noncommercial 1.0.0 / CC BY-NC-SA 4.0 · ffgeduca)." \
      --prerelease
 
    # O reemplazar el adjunto en un pre-release existente
-   gh release upload v0.1.0-alpha.1 dist/FPBlocks_1CFGM_IEA.html --clobber
+   gh release upload v0.2.0-alpha.1 dist/FPBlocks_1CFGM_IEA.html --clobber
    ```
