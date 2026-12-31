@@ -20,7 +20,9 @@ ESP32_FPBlocks/
 ├── .github/workflows/
 │   └── firebase-hosting-merge.yml  # Despliegue automático a Firebase Hosting en main
 ├── icons/                          # Icono SVG y PNG 192/512 (any y maskable)
-├── LICENSE                         # Licencia CC BY-NC-SA 4.0 (ffgeduca) + aviso Apache 2.0 Blockly
+├── LICENSE                         # Índice informativo de licencias + aviso Apache 2.0 de Google Blockly v11.2.2
+├── LICENSE-CODE                    # Texto íntegro PolyForm Noncommercial License 1.0.0 (código y scripts)
+├── LICENSE-DOCS                    # Texto íntegro CC BY-NC-SA 4.0 (documentación, guías, diseño, iconos)
 ├── README.md                       # Documentación de aula, uso offline, PWA y despliegue
 ├── ARCHITECTURE.md                 # Este documento técnico
 ├── .gitignore                      # Exclusión de binarios pesados, borradores y temporales
@@ -84,7 +86,7 @@ python3 scripts/build_dist.py
 
 ---
 
-## 3. Versionado y publicación de Pre-releases (`v0.1.0-alpha.x`)
+## 3. Versionado y publicación de versiones preliminares (`v0.1.0-alpha.x`)
 
 Se sigue el flujo semántico de versiones preliminares en la rama `main`:
 
@@ -105,7 +107,7 @@ Se sigue el flujo semántico de versiones preliminares en la rama `main`:
    # Nuevo pre-release
    gh release create v0.1.0-alpha.2 dist/FPBlocks_1CFGM_IEA.html \
      --title "v0.1.0-alpha.2 - Versión preliminar" \
-     --notes "Cambios de la versión preliminar (CC BY-NC-SA 4.0 - ffgeduca)." \
+     --notes "Cambios de la versión preliminar (PolyForm Noncommercial 1.0.0 / CC BY-NC-SA 4.0 · ffgeduca)." \
      --prerelease
 
    # O reemplazar el adjunto en un pre-release existente

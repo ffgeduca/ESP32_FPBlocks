@@ -56,8 +56,19 @@ Consulta [`ARCHITECTURE.md`](ARCHITECTURE.md) para ver el detalle técnico de lo
 
 ---
 
-## Autoría y Licencia
+## Autoría y licencia
 
-- **Autoría:** **ffgeduca**
-- **Licencia:** [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es) — consulta el archivo [`LICENSE`](LICENSE).
-- **Componentes de terceros:** Google Blockly v11.2.2 (Apache License 2.0) incluido localmente en `vendor/blockly/` y en el paquete `dist/`.
+Autoría: **ffgeduca** ([https://ffgeduca.org](https://ffgeduca.org)).
+
+Este repositorio aplica un esquema de licencia dual según el tipo de contenido:
+
+- **Código fuente y scripts originales:** **PolyForm Noncommercial License 1.0.0** (ver [`LICENSE-CODE`](LICENSE-CODE)).
+- **Documentación, guías, diseño, iconos y material didáctico original:** **Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)** (ver [`LICENSE-DOCS`](LICENSE-DOCS)).
+
+El uso personal, el uso docente en aulas y centros educativos sin ánimo de lucro, así como el uso por familias, personas cuidadoras y asociaciones sin ánimo de lucro reales está permitido sin pedir permiso, reconociendo siempre la autoría (`ffgeduca`).
+
+Queda prohibido cualquier uso comercial o lucrativo, incluida su integración o uso en academias privadas, cursos o temarios de pago, preparación remunerada de oposiciones y la presentación del material como obra propia sin atribución, reservándose el autor las acciones legales oportunas frente a usos no autorizados.
+
+**Componentes de terceros:** **Google Blockly v11.2.2**, incluido localmente en `vendor/blockly/` y empaquetado en `dist/`, se distribuye bajo su licencia original **Apache License 2.0** ([https://www.apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0)), independiente de la licencia del código y materiales propios de `ffgeduca`.
+
+Este resumen tiene carácter meramente informativo y, a efectos legales, prevalece el texto íntegro de [`LICENSE-CODE`](LICENSE-CODE) y [`LICENSE-DOCS`](LICENSE-DOCS).

@@ -11,6 +11,8 @@ __pycache__
 *.py
 *.md
 LICENSE
+LICENSE-CODE
+LICENSE-DOCS
 wrangler.jsonc
 firebase.json
 .firebaserc
